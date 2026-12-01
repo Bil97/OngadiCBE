@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="OngadiCBE/OngadiCBE.Shared/OngadiCBE.Shared.csproj" />
+  <Project Path="OngadiCBE/OngadiCBE.Web/OngadiCBE.Web.csproj" />
+  <Project Path="OngadiCBE/OngadiCBE/OngadiCBE.csproj" />
+</Solution>

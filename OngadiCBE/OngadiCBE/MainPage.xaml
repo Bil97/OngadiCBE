@@ -1,0 +1,12 @@
+﻿<ContentPage xmlns:local="clr-namespace:OngadiCBE"
+             xmlns:shared="clr-namespace:OngadiCBE.Shared;assembly=OngadiCBE.Shared"
+             x:Class="OngadiCBE.MainPage"
+             BackgroundColor="{DynamicResource PageBackgroundColor}">
+
+    <BlazorWebView x:Name="blazorWebView" HostPage="wwwroot/index.html">
+        <BlazorWebView.RootComponents>
+            <RootComponent Selector="#app" ComponentType="{x:Type shared:Routes}" />
+        </BlazorWebView.RootComponents>
+    </BlazorWebView>
+
+</ContentPage>
